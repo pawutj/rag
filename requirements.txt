@@ -1,0 +1,19 @@
+# PDF Processing
+pypdf2
+
+# Langchain for text splitting and embeddings
+langchain
+langchain-community
+langchain-openai
+
+# OpenAI for embeddings and LLM
+openai
+
+# Supabase client
+supabase
+
+# Environment variables
+python-dotenv
+
+# Token counting
+tiktoken
